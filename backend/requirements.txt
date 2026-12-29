@@ -1,0 +1,14 @@
+# OriginX Backend Inference Dependencies
+# Tested in the existing `deeplearning` conda environment (Python 3.11.18, CPU).
+# Do NOT upgrade core ML libraries without verifying joblib artifact compatibility.
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic==2.14.4
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.4.6
+scipy==1.17.1
+torch==2.16.0
+transformers==5.27.1
+sentence-transformers==6.3.0
