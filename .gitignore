@@ -38,8 +38,6 @@ anaconda_projects/
 data/
 embeddings/
 test_backup/
-models/
-results/
 *.npy
 *.npz
 *.joblib

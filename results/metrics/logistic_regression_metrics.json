@@ -1,0 +1,9 @@
+{
+    "model": "Logistic Regression",
+    "accuracy": 0.85695,
+    "macro_f1": 0.8569458285403602,
+    "training_samples": 200000,
+    "validation_samples": 40000,
+    "features": 100000,
+    "roc_auc": 0.934763285
+}

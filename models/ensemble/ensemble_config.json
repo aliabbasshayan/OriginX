@@ -1,0 +1,22 @@
+{
+    "ensemble_name": "TFIDF_BGE_Weighted_Ensemble",
+    "models": {
+        "tfidf_logistic_regression": {
+            "path": "models/baseline/logistic_regression_model.joblib",
+            "weight": 0.12
+        },
+        "tfidf_mlp": {
+            "path": "models/neural_network/mlp_neural_network.joblib",
+            "weight": 0.82
+        },
+        "bge_mlp": {
+            "path": "models/embeddings/bge_mlp_model.joblib",
+            "weight": 0.06
+        }
+    },
+    "threshold": 0.05812,
+    "positive_class": 1,
+    "negative_class": 0,
+    "primary_metric": "macro_f1",
+    "selection_dataset": "validation"
+}

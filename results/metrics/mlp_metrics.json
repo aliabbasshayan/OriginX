@@ -1,0 +1,13 @@
+{
+    "model": "MLP Neural Network",
+    "accuracy": 0.85485,
+    "macro_f1": 0.8546488572746509,
+    "roc_auc": 0.9286872575,
+    "iterations": 13,
+    "best_internal_validation_score": 0.90125,
+    "training_samples": 200000,
+    "validation_samples": 40000,
+    "optimized_threshold": 0.6899999999999997,
+    "optimized_macro_f1": 0.8571767732365289,
+    "threshold": 0.6899999999999997
+}

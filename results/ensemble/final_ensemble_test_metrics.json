@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.9485850260765866,
+    "macro_f1": 0.7748051287745482,
+    "weighted_f1": 0.9493378006503443,
+    "roc_auc": 0.939420716706207,
+    "human_precision": 0.5594653412934153,
+    "human_recall": 0.5956290996759397,
+    "threshold": 0.05812,
+    "weights": {
+        "tfidf_lr": 0.12,
+        "tfidf_mlp": 0.82,
+        "bge_mlp": 0.06
+    },
+    "test_samples": 1085073
+}
